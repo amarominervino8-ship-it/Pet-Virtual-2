@@ -1,0 +1,18 @@
+PET VIRTUAL - VERSAO PARA GITHUB PAGES
+
+ARQUIVOS
+- index.html: página principal e formulário de adoção.
+- style.css: visual original enviado para o projeto.
+- script.js: regras do pet, ações, humor, crescimento, diário e salvamento local.
+
+COMO PUBLICAR
+1. Extraia o arquivo Pet-Virtual-GitHub-Pages.zip.
+2. Entre no repositório do projeto no GitHub.
+3. Substitua os arquivos antigos index.html e style.css pelos novos.
+4. Envie também o arquivo script.js para a raiz do repositório.
+5. O servidor.py não é necessário nesta versão e não deve ser usado pelo GitHub Pages.
+6. Em Settings > Pages, confira se a publicação está configurada para a branch e pasta corretas.
+7. Aguarde a publicação e abra o endereço do GitHub Pages.
+
+OBSERVAÇÃO
+O estado do pet é salvo no localStorage do navegador. Portanto, ele permanece salvo no mesmo navegador/dispositivo, mas não é sincronizado entre pessoas, navegadores ou dispositivos diferentes.
